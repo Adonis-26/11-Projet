@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import SectionLabel from "../SectionLabel/SectionLabel";
 import "./CvSection.css";
 
-const CV = "/adonis-YN-DEV.pdf";
+const CV = "/ADONIS%20YN.pdf";
 
 const reperes = [
   { chiffre: "10", legende: "ans dans l’informatique" },
